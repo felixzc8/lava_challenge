@@ -1,0 +1,24 @@
+.container {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.stars {
+  display: flex;
+  align-items: center;
+}
+
+.star {
+  width: 20px;
+  height: 20px;
+}
+
+.count {
+  font-family: var(--font-space);
+  font-weight: 700;
+  font-size: 14px;
+  line-height: 21px;
+  color: black;
+  opacity: 0.5;
+}
